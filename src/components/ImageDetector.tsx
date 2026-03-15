@@ -11,7 +11,7 @@ export function ImageDetector() {
   const [imageSrc, setImageSrc] = useState<string | null>(null)
   const [isDragging, setIsDragging] = useState(false)
   const [isProcessing, setIsProcessing] = useState(false)
-  const { isLoading, detections, stats, detectFrame } = useObjectDetection()
+  const { detections, stats, detectFrame } = useObjectDetection()
 
   const processImage = useCallback(
     async (src: string) => {
